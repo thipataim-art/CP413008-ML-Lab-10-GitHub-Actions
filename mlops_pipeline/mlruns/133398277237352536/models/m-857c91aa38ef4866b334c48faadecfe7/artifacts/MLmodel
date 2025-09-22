@@ -1,0 +1,22 @@
+artifact_path: file:///C:/663380276-2%28C%29/Machine%20Learning%20Engineering%20for%20Production%20%E0%B8%9B%E0%B8%B53/mlops_pipeline/mlruns/133398277237352536/models/m-857c91aa38ef4866b334c48faadecfe7/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.18
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.4.0
+model_id: m-857c91aa38ef4866b334c48faadecfe7
+model_size_bytes: 2019
+model_uuid: m-857c91aa38ef4866b334c48faadecfe7
+prompts: null
+run_id: 529ef5cf8bd345e5bf3434f4b9b1df6e
+utc_time_created: '2025-09-22 11:26:14.990868'
